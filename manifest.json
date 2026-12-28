@@ -45,8 +45,8 @@
       "required": false,
       "version": "1.0.0",
       "filename": "samples-vn-v1.zip",
-      "sizeBytes": 3565078,
-      "sha256": "35a8207edef8d04d3fb24538d33a7c343fd7ac2f58f7715fdb78962fadf7f780",
+      "sizeBytes": 3631738,
+      "sha256": "56a5b48d96f1cb7d8384c34a5fff251034c0168b4432c39f5f011aaa0aaf8ea0",
       "extractTo": "sample-projects",
       "checkFile": "sample-projects/phuong-trinh-bac-hai-toan-10/project.json",
       "urls": [
