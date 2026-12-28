@@ -1,0 +1,73 @@
+{
+  "manifestVersion": "1.0",
+  "releaseTag": "v1.0.0",
+  "repository": "https://github.com/Hoang130203/vietstem-studio-assets",
+  "updatedAt": "2026-12-28T11:05:00Z",
+  "components": [
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg 8.1 (Windows LGPL)",
+      "description": "Xuất video MP4 H.264 bằng bộ mã hóa phần cứng Windows (NVENC / QSV / AMF / MediaFoundation / OpenH264). Sạch bản quyền thương mại LGPL-2.1.",
+      "license": "LGPL-2.1",
+      "required": true,
+      "version": "8.1-lgpl",
+      "filename": "ffmpeg-win64-lgpl.zip",
+      "sizeBytes": 74305418,
+      "sha256": "cf8380b0041be029b910da00ca6c724533aa0757de525107a461f351e564d86c",
+      "extractTo": "bin",
+      "checkFile": "bin/ffmpeg.exe",
+      "urls": [
+        "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v1.0.0/ffmpeg-win64-lgpl.zip"
+      ]
+    },
+    {
+      "id": "vieneu-tts-cpp-win64",
+      "name": "VieNeu-TTS.cpp Runtime (CPU)",
+      "description": "Runtime C++ native đọc tiếng Việt offline siêu nhẹ (không cần cài Python/PyTorch), kèm sea_g2p và ONNX Runtime.",
+      "license": "MIT",
+      "required": true,
+      "version": "0.1.3",
+      "filename": "vieneu-tts-win-cpu.zip",
+      "sizeBytes": 28476376,
+      "sha256": "0ec6bad970f4653503fb863f6b3de934abb47289e8d3bb6fab266bada493be48",
+      "extractTo": "tts/runtime",
+      "checkFile": "tts/runtime/vieneu-tts-cli.exe",
+      "urls": [
+        "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v1.0.0/vieneu-tts-win-cpu.zip",
+        "https://github.com/dduongtrandai/VieNeu-TTS.cpp/releases/download/v0.1.3/vieneu-tts-win-cpu.zip"
+      ]
+    },
+    {
+      "id": "samples-vn",
+      "name": "Bài giảng mẫu Toán 10 (Giọng thật VieNeu)",
+      "description": "Dự án mẫu Phương trình bậc hai của Thầy Minh kèm WAV 48kHz thật và dữ liệu lip-sync sẵn.",
+      "license": "VietSTEM Sample",
+      "required": false,
+      "version": "1.0.0",
+      "filename": "samples-vn-v1.zip",
+      "sizeBytes": 3565078,
+      "sha256": "35a8207edef8d04d3fb24538d33a7c343fd7ac2f58f7715fdb78962fadf7f780",
+      "extractTo": "sample-projects",
+      "checkFile": "sample-projects/phuong-trinh-bac-hai-toan-10/project.json",
+      "urls": [
+        "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v1.0.0/samples-vn-v1.zip"
+      ]
+    },
+    {
+      "id": "agent-skills",
+      "name": "Coding Agent Skill & Sidecar Scripts",
+      "description": "SKILL.md cho Antigravity / Claude Code / Codex / Cursor, script tải model VieNeu-TTS và tệp bản quyền.",
+      "license": "MIT",
+      "required": false,
+      "version": "1.0.0",
+      "filename": "agent-skills-v1.zip",
+      "sizeBytes": 11569,
+      "sha256": "552c34d7e55f51b22c8cdaa7f9b4fe51c82c72fe874c6875d31a42a654927133",
+      "extractTo": "skills",
+      "checkFile": "skills/skills/vietstem-studio/SKILL.md",
+      "urls": [
+        "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v1.0.0/agent-skills-v1.zip"
+      ]
+    }
+  ]
+}

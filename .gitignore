@@ -1,0 +1,14 @@
+# Do not commit large binaries or generated release archives to Git history.
+# Large archives are uploaded to GitHub Releases and referenced via manifest.json.
+dist-assets/
+*.zip
+*.tar.gz
+*.exe
+*.dll
+*.gguf
+*.onnx
+*.wav
+*.mp3
+*.mp4
+.tmp/
+Thumbs.db

@@ -1,0 +1,13 @@
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+Upstream project: https://github.com/pnnbao97/VieNeu-TTS
+Author: pnnbao97
+
+VieNeu-TTS is licensed under the Apache License, Version 2.0.
+Commercial use, modification, distribution, and patent use are permitted subject to
+preserving copyright notices, including a copy of the license, and stating changes.
+
+Note: Please verify the individual model card licenses on Hugging Face before
+redistributing third-party pretrained model weights in commercial packages.
