@@ -1,8 +1,8 @@
 {
   "manifestVersion": "1.0",
-  "releaseTag": "v2.1.0",
+  "releaseTag": "v2.1.1",
   "repository": "https://github.com/Hoang130203/vietstem-studio-assets",
-  "updatedAt": "2026-12-29T03:35:56Z",
+  "updatedAt": "2026-12-29T03:51:11Z",
   "components": [
     {
       "id": "ffmpeg",
@@ -71,15 +71,15 @@
     }
   ],
   "app": {
-    "version": "2.1.0",
-    "releaseTag": "v2.1.0",
-    "releaseNotes": "Auto-Update 1-click & AI MCP (check_app_update/update_app), cập nhật real-time Thư viện + Toastify AI/Xuất MP4 tường minh, nút Xem trực tiếp ngay trong popup Xuất video, chống tràn cửa sổ & khuyết nút điều khiển.",
-    "publishedAt": "2026-12-29T03:35:56Z",
+    "version": "2.1.1",
+    "releaseTag": "v2.1.1",
+    "releaseNotes": "Đổi biểu tượng ứng dụng Windows (taskbar & .exe) sang logo VietSTEM Studio mới.",
+    "publishedAt": "2026-12-29T03:51:11Z",
     "filename": "vietstem-studio.exe",
-    "sizeBytes": 28964352,
-    "sha256": "a07fcb230810b2f365186267bb91c3ee4f21f0b6aa7f13d6ffef62343bd9cd19",
+    "sizeBytes": 28972544,
+    "sha256": "c448f9f4afde599be4b70ae95b3ca5e26bc36c7818aafd681e6d4210c3432916",
     "urls": [
-      "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v2.1.0/vietstem-studio.exe"
+      "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v2.1.1/vietstem-studio.exe"
     ]
   }
 }
