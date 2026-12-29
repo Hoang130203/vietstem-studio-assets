@@ -1,8 +1,8 @@
 {
   "manifestVersion": "1.0",
-  "releaseTag": "v1.0.0",
+  "releaseTag": "v2.1.0",
   "repository": "https://github.com/Hoang130203/vietstem-studio-assets",
-  "updatedAt": "2026-12-28T11:05:00Z",
+  "updatedAt": "2026-12-29T03:35:56Z",
   "components": [
     {
       "id": "ffmpeg",
@@ -69,5 +69,17 @@
         "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v1.0.0/agent-skills-v1.zip"
       ]
     }
-  ]
+  ],
+  "app": {
+    "version": "2.1.0",
+    "releaseTag": "v2.1.0",
+    "releaseNotes": "Auto-Update 1-click & AI MCP (check_app_update/update_app), cập nhật real-time Thư viện + Toastify AI/Xuất MP4 tường minh, nút Xem trực tiếp ngay trong popup Xuất video, chống tràn cửa sổ & khuyết nút điều khiển.",
+    "publishedAt": "2026-12-29T03:35:56Z",
+    "filename": "vietstem-studio.exe",
+    "sizeBytes": 28964352,
+    "sha256": "a07fcb230810b2f365186267bb91c3ee4f21f0b6aa7f13d6ffef62343bd9cd19",
+    "urls": [
+      "https://github.com/Hoang130203/vietstem-studio-assets/releases/download/v2.1.0/vietstem-studio.exe"
+    ]
+  }
 }
